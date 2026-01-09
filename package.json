@@ -1,0 +1,11 @@
+{
+  "name": "sql-to-er-tool",
+  "version": "1.0.0",
+  "description": "Tool to generate ER diagrams from SQL files",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "^11.4.2"
+  }
+}

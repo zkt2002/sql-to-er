@@ -1,0 +1,2841 @@
+%%{init: {'maxTextSize': 10000000}}%%
+erDiagram
+    bc_audit_log {
+        int8 id
+    }
+    bc_basic_result_set {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_batch_generate_rule {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_code_validity_rule_id
+        int8 fk_process_id
+    }
+    bc_biz_event {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_business_variable {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_by_product {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_co_product_id
+        int8 fk_material_id
+        int8 fk_unit_id
+        int8 fk_process_id
+    }
+    bc_capacity {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workstation_id
+        int8 fk_process_id
+        int8 fk_material_id
+    }
+    bc_co_product {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+    }
+    bc_co_product_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_co_product_id
+        int8 fk_operator_id
+    }
+    bc_code_rule_config {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_code_rule_config_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_code_validity_rule_id
+    }
+    bc_code_validity_rule {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_code_rule_config_id
+    }
+    bc_cost_center {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_user_group_id
+    }
+    bc_custom_column {
+        int8 id
+    }
+    bc_custom_dialect {
+        int8 id
+    }
+    bc_custom_print_template {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_custom_print_template_scene_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_custom_print_template_id
+        int8 fk_material_id
+        int8 fk_customer_id
+    }
+    bc_custom_schema {
+        int8 id
+        int8 fk_parent_id
+    }
+    bc_cutting_plan {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_cutting_plan_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cutting_plan_id
+        int8 fk_material_id
+        int8 fk_third_party_organization_id
+        int8 fk_packaging_relationship_id
+    }
+    bc_defective_phenomenon {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_defective_type_id
+        int8 fk_product_level_id
+    }
+    bc_defective_reason {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_defective_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_dict {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_dict_item {
+        int8 id
+        int8 fk_dict_id
+        int8 fk_factory_id
+    }
+    bc_district {
+        int8 id
+    }
+    bc_export_log {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_final_file {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_freeze_cause {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_image_lib {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_import_log {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_incoming_material_model {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_intermediate_file {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_layered_scheme {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_layered_scheme_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_layered_scheme_id
+        int8 fk_material_id
+        int8 fk_third_party_organization_id
+    }
+    bc_ledger_account {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_material {
+        int8 id
+        int8 fk_material_type_id
+        int8 fk_unit_id
+        int8 fk_factory_id
+        int8 fk_material_attr_id
+        int8 fk_inventory_properties_rule_id
+        int8 fk_iqc_inspection_plan_id
+        int8 fk_material_short_code_id
+        int8 fk_incoming_material_model_id
+        int8 fk_thickness_id
+    }
+    bc_material_attr {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_material_batch_generate_rule_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_batch_generate_rule_id
+    }
+    bc_material_bill {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_unit_id
+    }
+    bc_material_bill_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_bill_id
+        int8 fk_material_id
+        int8 fk_unit_id
+        int8 fk_process_id
+    }
+    bc_material_bill_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_bill_id
+        int8 fk_operator_id
+    }
+    bc_material_outbound_strategy_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_outbound_strategy_id
+    }
+    bc_material_packaging_relationship_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_packaging_relationship_id
+        int8 fk_material_id
+    }
+    bc_material_process_route_lnk {
+        int8 id
+        int8 fk_material_id
+        int8 fk_process_route_id
+    }
+    bc_material_project_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_project_id
+    }
+    bc_material_short_code {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_material_third_party_organization_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_third_party_organization_id
+    }
+    bc_material_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_material_unit_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_primary_unit_id
+        int8 fk_target_unit_id
+    }
+    bc_mfg_bom {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_unit_id
+    }
+    bc_mfg_bom_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_bom_id
+        int8 fk_material_id
+        int8 fk_process_id
+        int8 fk_unit_id
+    }
+    bc_mfg_bom_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_bom_id
+        int8 fk_operator_id
+    }
+    bc_mfg_speed {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_shift_id
+        int8 fk_workstation_id
+    }
+    bc_package_release {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_packaging_relationship {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_packaging_relationship_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_packaging_relationship_id
+    }
+    bc_personal_config {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_print_rule_config {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_process_id
+        int8 fk_print_template_id
+    }
+    bc_print_template {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_print_template_variable {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_print_template_id
+    }
+    bc_printer_setup {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_print_template_id
+    }
+    bc_process {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_unit_id
+        int8 fk_produce_line_side_warehouse_id
+        int8 fk_qualified_line_side_warehouse_id
+        int8 fk_defective_line_side_warehouse_id
+        int8 fk_scrap_line_side_warehouse_id
+    }
+    bc_process_defective_phenomenon_lnk {
+        int8 id
+        int8 fk_process_id
+        int8 fk_defective_phenomenon_id
+    }
+    bc_process_number {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workshop_id
+        int8 fk_equipment_id
+        int8 fk_thickness_id
+        int8 fk_inspection_plan_id
+        int8 fk_first_inspection_plan_id
+    }
+    bc_process_number_inspection_plan_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_process_number_id
+        int8 fk_inspection_plan_id
+        int8 fk_inspection_plan_item_id
+        int8 fk_inspection_item_id
+    }
+    bc_process_route {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_repair_source_process_route_id
+    }
+    bc_process_route_step {
+        int8 id
+        int8 fk_process_route_id
+        int8 fk_process_id
+        int8 fk_next_id
+        int8 fk_factory_id
+    }
+    bc_process_work_hour_setting_lnk {
+        int8 id
+        int8 fk_process_id
+        int8 fk_work_hour_setting_id
+    }
+    bc_process_workstation_lnk {
+        int8 id
+        int8 fk_process_id
+        int8 fk_workstation_id
+    }
+    bc_procurement_section {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_product_level {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_project {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_third_party_organization_id
+        int8 fk_quality_principal_id
+    }
+    bc_qrcode_registry {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_reform_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_scrap_reason {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_severity {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_product_level_id
+        _int8 fk_defective_phenomenon_ids
+    }
+    bc_skill_matrix {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_skill_matrix_type_id
+    }
+    bc_skill_matrix_custom_info {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_skill_matrix_id
+    }
+    bc_skill_matrix_data {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_skill_matrix_user_id
+        int8 fk_skill_matrix_row_item_id
+        int8 fk_skill_matrix_level_id
+    }
+    bc_skill_matrix_level {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_skill_matrix_id
+    }
+    bc_skill_matrix_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_skill_matrix_id
+        int8 fk_operator_id
+    }
+    bc_skill_matrix_row {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_skill_matrix_id
+    }
+    bc_skill_matrix_row_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_skill_matrix_row_id
+    }
+    bc_skill_matrix_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_skill_matrix_user {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_skill_matrix_id
+    }
+    bc_system_config {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_tenant_config {
+        int8 id
+    }
+    bc_thickness {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_third_party_organization {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_district_id
+    }
+    bc_unfreeze_measure {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_unit {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_wet_process_product_level {
+        int8 id
+        int8 fk_factory_id
+    }
+    bc_work_hour_setting {
+        int8 id
+        int8 fk_factory_id
+    }
+    cdc_heart_beat {
+        int8 id
+    }
+    ctc_ctask {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ctask_biz_id
+    }
+    ctc_ctask_biz {
+        int8 id
+        int8 fk_factory_id
+    }
+    ctc_ctask_representation {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ctask_id
+    }
+    ctc_ctask_stakeholder {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ctask_id
+        int8 fk_ctask_biz_id
+    }
+    ec_biz_event_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_event_id
+    }
+    ec_mo_extend {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_biz_id
+    }
+    ec_sync_information {
+        int8 id
+        int8 fk_factory_id
+    }
+    ec_sync_information_deal_result {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_sync_information_id
+    }
+    ec_wms_extend {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_biz_id
+    }
+    eqp_ccheck_grade {
+        int8 id
+        int8 fk_factory_id
+    }
+    eqp_ccheck_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ccheck_item_type_id
+        int8 fk_basic_result_set_id
+    }
+    eqp_ccheck_item_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    eqp_ccheck_task {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_equipment_id
+        int8 fk_cplan_id
+        int8 fk_cchecklist_id
+        int8 fk_ccheck_task_trigger_id
+        int8 fk_tooling_id
+    }
+    eqp_ccheck_task_approval_config {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ccheck_task_id
+    }
+    eqp_ccheck_task_approval_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ccheck_task_id
+    }
+    eqp_ccheck_task_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ccheck_task_id
+        int8 fk_operator_id
+    }
+    eqp_ccheck_task_section {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ccheck_task_id
+        int8 fk_ccheck_item_type_id
+    }
+    eqp_ccheck_task_section_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ccheck_task_section_id
+        int8 fk_ccheck_task_id
+        int8 fk_cchecklist_section_item_id
+        int8 fk_ccheck_item_id
+    }
+    eqp_ccheck_task_trigger {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cplan_id
+        int8 fk_cchecklist_id
+    }
+    eqp_cchecklist {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_ccheck_grade_id
+    }
+    eqp_cchecklist_equipment {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cchecklist_id
+        int8 fk_equipment_id
+    }
+    eqp_cchecklist_section {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cchecklist_id
+        int8 fk_ccheck_item_type_id
+    }
+    eqp_cchecklist_section_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cchecklist_section_id
+        int8 fk_ccheck_item_id
+    }
+    eqp_cchecklist_tooling {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cchecklist_id
+        int8 fk_tooling_id
+    }
+    eqp_cplan {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cchecklist_id
+    }
+    eqp_cplan_region {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cplan_id
+        int8 fk_cchecklist_id
+    }
+    eqp_data_acquisition {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_equipment_id
+        int8 fk_mfg_order_id
+        int8 fk_material_id
+        int8 fk_unit_id
+    }
+    eqp_equipment {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_equipment_category_id
+        int8 fk_principal_id
+        int8 fk_third_party_organization_id
+        int8 fk_parent_id
+        int8 fk_warehouse_space_id
+        int8 fk_warehouse_id
+    }
+    eqp_equipment_category {
+        int8 id
+        int8 fk_parent_id
+        int8 fk_factory_id
+    }
+    eqp_equipment_transfer_order {
+        int8 id
+        int8 fk_factory_id
+    }
+    eqp_mfg_tooling_consume_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_report_log_id
+        int8 fk_tooling_id
+    }
+    eqp_product_mode_setting {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_process_route_id
+        int8 fk_process_route_step_id
+        int8 fk_process_id
+    }
+    eqp_spare_part {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_spare_part_category_id
+        int8 fk_unit_id
+    }
+    eqp_spare_part_category {
+        int8 id
+        int8 fk_parent_id
+        int8 fk_factory_id
+    }
+    eqp_spare_part_usage_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_spare_part_id
+        int8 fk_equipment_id
+        int8 fk_tooling_id
+    }
+    eqp_tooling {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_tooling_category_id
+        int8 fk_unit_id
+        int8 fk_principal_id
+    }
+    eqp_tooling_category {
+        int8 id
+        int8 fk_parent_id
+        int8 fk_factory_id
+    }
+    eqp_tooling_consume_accumulation {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_tooling_id
+    }
+    gemba_check_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_check_type_id
+        int8 fk_basic_result_set_id
+        int8 fk_rectification_problem_type_id
+    }
+    gemba_check_item_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_check_type_id
+        int8 fk_basic_result_set_id
+        int8 fk_rectification_problem_type_id
+    }
+    gemba_check_task {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_plan_id
+        int8 fk_checklist_id
+        int8 fk_check_task_trigger_id
+    }
+    gemba_check_task_approval_config {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_check_task_id
+    }
+    gemba_check_task_approval_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_check_task_id
+    }
+    gemba_check_task_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_check_task_id
+        int8 fk_operator_id
+    }
+    gemba_check_task_section {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_check_task_id
+    }
+    gemba_check_task_section_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_check_task_id
+        int8 fk_check_task_section_id
+        int8 fk_check_item_id
+        int8 fk_checklist_section_item_id
+        int8 fk_rectification_problem_id
+    }
+    gemba_check_task_trigger {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_plan_id
+        int8 fk_checklist_id
+    }
+    gemba_check_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    gemba_check_type_snapshot {
+        int8 id
+        int8 fk_factory_id
+    }
+    gemba_checklist {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_subject_id
+    }
+    gemba_checklist_section {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_checklist_id
+        int8 fk_check_type_id
+    }
+    gemba_checklist_section_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_checklist_section_id
+        int8 fk_check_item_id
+    }
+    gemba_checklist_section_item_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_checklist_section_id
+        int8 fk_check_item_id
+    }
+    gemba_checklist_section_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_checklist_id
+        int8 fk_check_type_id
+    }
+    gemba_checklist_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_subject_id
+    }
+    gemba_plan {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_checklist_id
+    }
+    gemba_plan_region {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_plan_id
+        int8 fk_checklist_id
+    }
+    gemba_plan_region_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_plan_id
+        int8 fk_checklist_id
+    }
+    gemba_plan_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_checklist_id
+    }
+    gemba_rectification_problem {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_rectification_problem_type_id
+        int8 fk_check_task_id
+        int8 fk_principal_id
+        int8 fk_transfer_user_id
+        int8 fk_close_user_id
+        int8 fk_checker_id
+        int8[] fk_principal_ids
+    }
+    gemba_rectification_problem_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_rectification_problem_id
+        int8 fk_operator_id
+    }
+    gemba_rectification_problem_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    gemba_rectification_problem_type_snapshot {
+        int8 id
+        int8 fk_factory_id
+    }
+    gemba_region {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workshop_id
+    }
+    gemba_region_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workshop_id
+    }
+    gemba_result_set {
+        int8 id
+        int8 fk_factory_id
+    }
+    gemba_result_set_snapshot {
+        int8 id
+        int8 fk_factory_id
+    }
+    gemba_subject {
+        int8 id
+        int8 fk_factory_id
+    }
+    gemba_subject_snapshot {
+        int8 id
+        int8 fk_factory_id
+    }
+    kie_knowledge {
+        int8 id
+        int8 fk_factory_id
+    }
+    kie_knowledge_approval_rule {
+        int8 id
+        int8 fk_factory_id
+    }
+    kie_knowledge_like_record {
+        int8 id
+        int8 fk_user_id
+        int8 fk_knowledge_id
+        int8 fk_exception_id
+    }
+    kie_knowledge_linked_object {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_knowledge_id
+    }
+    kie_knowledge_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_knowledge_id
+        int8 fk_operator_id
+    }
+    kie_knowledge_search_history {
+        int8 id
+        int8 fk_factory_id
+    }
+    mc_notice {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_record_id
+    }
+    mc_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_template_id
+    }
+    mc_template {
+        int8 id
+        int8 fk_factory_id
+    }
+    mc_tenant_telephone {
+        int8 id
+        int8 fk_factory_id
+    }
+    mo_accompanying_mfg_order_print_log {
+        int8 id
+        int8 fk_factory_id
+    }
+    mo_bom_component {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_production_orders_id
+    }
+    mo_capacity_notice {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workstation_id
+        int8 fk_capacity_id
+    }
+    mo_charging_bucket_feed_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workshop_id
+        int8 fk_warehouse_space_id
+        int8 fk_material_id
+        int8 fk_old_warehouse_space_id
+        int8 fk_equipment_id
+    }
+    mo_cutting_material_produce_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_cutting_production_orders_id
+        int8 fk_produce_material_id
+        int8 fk_volume_number_id
+        int8 fk_first_warehouse_id
+        int8 fk_received_material_id
+        int8 fk_second_warehouse_id
+        int8 fk_double_pull_production_orders_id
+        int8 fk_equipment_id
+        int8 fk_user_id
+        int8 fk_material_produce_record_id
+    }
+    mo_cutting_weighing_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_report_record_id
+        int8 fk_material_produce_record_id
+    }
+    mo_dispatching_mfg_task {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_shift_id
+    }
+    mo_dispatching_mfg_task_equipment_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_dispatching_mfg_task_id
+        int8 fk_equipment_id
+    }
+    mo_dispatching_mfg_task_line_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_dispatching_mfg_task_id
+        int8 fk_line_id
+    }
+    mo_dispatching_mfg_task_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_dispatching_mfg_task_id
+        int8 fk_operator_id
+    }
+    mo_dispatching_mfg_task_print_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_dispatching_mfg_task_id
+        int8 fk_mfg_batch_id
+    }
+    mo_dispatching_mfg_task_user_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_dispatching_mfg_task_id
+        int8 fk_user_id
+    }
+    mo_esop_file {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_parent_id
+    }
+    mo_esop_file_approval_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_esop_file_detail_id
+        int8 fk_approver_id
+    }
+    mo_esop_file_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_esop_file_id
+        int8 fk_esop_file_type_id
+        int8 fk_material_id
+        int8 fk_process_route_id
+    }
+    mo_esop_file_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_esop_file_detail_id
+        int8 fk_operator_id
+    }
+    mo_esop_file_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    mo_layered_cutting_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_layered_volume_number_id
+        int8 fk_layered_cutting_volume_number_id
+    }
+    mo_layered_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_stretching_volume_number_id
+        int8 fk_layered_volume_number_id
+        int8 fk_layered_scheme_id
+        int8 fk_third_party_organization_id
+        int8 fk_material_id
+    }
+    mo_material_produce_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_process_route_step_id
+        int8 fk_process_id
+        int8 fk_material_id
+        int8 fk_equipment_id
+        int8 fk_process_number_id
+        int8 fk_inventory_list_id
+        int8 fk_volume_number_id
+        int8[] fk_mfg_order_produce_plan_item_ids
+        int8 fk_shift_id
+    }
+    mo_mfg_batch {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_process_route_step_id
+        int8 fk_process_id
+        int8 fk_mfg_task_id
+    }
+    mo_mfg_batch_freeze_config {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_mfg_batch_id
+        int8 fk_process_id
+        int8 fk_freeze_cause_id
+        int8 fk_process_route_step_id
+        int8 fk_unfreeze_measure_id
+    }
+    mo_mfg_batch_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_batch_id
+        int8 fk_operator_id
+    }
+    mo_mfg_batch_order_output_accumulation_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_batch_id
+        int8 fk_mfg_order_output_accumulation_id
+        int8 fk_pass_in_workstation_id
+        int8 fk_pass_in_mfg_task_id
+    }
+    mo_mfg_combination_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_production_orders_id
+        int8 fk_cutting_plan_detail_id
+    }
+    mo_mfg_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_operator_id
+    }
+    mo_mfg_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_process_route_id
+        int8 fk_mfg_order_priority_id
+        int8 fk_mfg_order_type_id
+        int8[] fk_third_party_organization_ids
+        int8 fk_packaging_relationship_id
+        int8 fk_cutting_plan_id
+        int8 fk_layered_scheme_id
+    }
+    mo_mfg_order_line_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_workshop_snapshot_id
+    }
+    mo_mfg_order_material_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+    }
+    mo_mfg_order_output_accumulation {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_process_route_step_id
+        int8 fk_process_id
+        int8 fk_unit_id
+    }
+    mo_mfg_order_priority {
+        int8 id
+        int8 fk_factory_id
+    }
+    mo_mfg_order_process_route_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+    }
+    mo_mfg_order_process_route_step_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_process_route_snapshot_id
+    }
+    mo_mfg_order_process_route_step_workstation_snapshot_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_process_route_step_snapshot_id
+        int8 fk_mfg_order_workstation_snapshot_id
+    }
+    mo_mfg_order_produce_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_mfg_batch_id
+        int8 fk_process_id
+        int8 fk_process_route_step_id
+        int8 fk_mfg_report_log_id
+        int8 fk_mfg_order_produce_plan_item_id
+        int8 fk_workstation_id
+        int8 fk_mfg_order_produce_plan_item_snapshot_id
+        int8 fk_material_id
+        int8 fk_undo_id
+        int8 fk_unit_id
+        int8 fk_mfg_task_id
+    }
+    mo_mfg_order_produce_plan {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+    }
+    mo_mfg_order_produce_plan_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_produce_plan_id
+        int8 fk_material_id
+        int8 fk_process_route_step_id
+        int8 fk_unit_id
+        int8 fk_mfg_order_produce_plan_item_snapshot_id
+    }
+    mo_mfg_order_produce_plan_item_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_unit_id
+        int8 fk_material_type_id
+        int8 fk_material_attr_id
+    }
+    mo_mfg_order_produce_plan_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_material_produce_plan_id
+        int8 fk_operator_id
+    }
+    mo_mfg_order_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    mo_mfg_order_workshop_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+    }
+    mo_mfg_order_workstation_snapshot {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_line_snapshot_id
+    }
+    mo_mfg_produce_scrap_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_production_orders_id
+        int8 fk_volume_number_id
+        int8 fk_inventory_list_id
+        int8 fk_warehouse_id
+        int8 fk_material_id
+        int8 fk_workstation_id
+        int8 fk_process_id
+    }
+    mo_mfg_report_defective_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_report_log_id
+    }
+    mo_mfg_report_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_process_route_step_id
+        int8 fk_process_id
+        int8 fk_workstation_id
+        int8 fk_reporter_id
+        int8 fk_undo_id
+        int8 fk_mfg_batch_id
+        int8 fk_mfg_task_id
+        int8 fk_equipment_id
+        int8 fk_shift_id
+        int8 fk_material_id
+        int8 fk_mfg_report_log_id
+    }
+    mo_mfg_report_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_process_route_step_id
+        int8 fk_process_id
+        int8 fk_material_id
+        int8 fk_operator_id
+        int8 fk_shift_id
+        int8 fk_workstation_id
+        int8 fk_equipment_id
+        int8 fk_process_number_id
+        int8[] fk_material_produce_record_ids
+        int8 fk_volume_number_id
+        int8 fk_layered_scheme_id
+        int8 fk_cutting_plan_id
+        int8 fk_packaging_relationship_id
+        int8 fk_third_party_organization_id
+        int8 fk_mfg_report_record_id
+        int8 fk_steel_core_number_id
+        int8 fk_reel_shaft_id
+    }
+    mo_mfg_task {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_process_route_step_id
+        int8 fk_process_id
+        int8 fk_workstation_id
+        int8 fk_source_mfg_task_id
+    }
+    mo_mfg_task_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_task_id
+        int8 fk_operator_id
+    }
+    mo_mfg_trace_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_cutting_volume_number_id
+        int8 fk_layered_cutting_volume_number_id
+        int8 fk_layered_volume_number_id
+        int8 fk_stretching_volume_number_id
+        int8 fk_composite_volume_number_id
+        int8 fk_volume_number_id
+        int8 fk_casting_volume_number_id
+        int8 fk_process_number_id
+    }
+    mo_mfg_user_output_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_report_log_id
+        int8 fk_user_id
+    }
+    mo_mfg_user_work_hour_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_report_log_id
+        int8 fk_user_id
+        int8 fk_work_hour_setting_id
+    }
+    mo_production_orders {
+        int8 id
+        int8 fk_factory_id
+    }
+    mo_pw_calc_formula {
+        int8 id
+        int8 fk_factory_id
+    }
+    mo_pw_calc_group {
+        int8 id
+        int8 fk_factory_id
+    }
+    mo_pw_calc_metrics {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pw_calc_metrics_type_id
+    }
+    mo_pw_calc_metrics_ref_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pw_calc_metrics_id
+    }
+    mo_pw_calc_metrics_type {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_parent_id
+    }
+    mo_pw_calc_project {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pw_calc_formula_id
+    }
+    mo_pw_calc_project_alert {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pw_calc_project_id
+    }
+    mo_pw_calc_project_user_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pw_calc_project_id
+        int8 fk_user_id
+    }
+    mo_pw_payroll_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pw_calc_project_id
+        int8 fk_user_id
+        int8 fk_mfg_order_id
+        int8 fk_mfg_report_log_id
+        int8 fk_material_id
+        int8 fk_process_id
+        int8 fk_workstation_id
+        int8 fk_mfg_task_id
+    }
+    mo_pw_payroll_report {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pw_calc_project_id
+        int8 fk_pw_calc_group_id
+        int8 fk_user_id
+    }
+    mo_pw_piece_rate {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_process_id
+    }
+    mo_reel_shaft {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_volume_number_id
+    }
+    mo_reform_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_report_record_id
+        int8 fk_old_material_id
+        int8 fk_new_material_id
+        int8 fk_old_inventory_list_id
+        int8 fk_new_inventory_list_id
+        int8 fk_warehouse_id
+    }
+    mo_repair_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_produce_record_id
+        int8 fk_original_volume_number_id
+        int8 fk_replace_volume_number_id
+        int8 fk_mfg_report_record_id
+    }
+    mo_rework_mfg_order_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_material_id
+        int8 fk_warehouse_space_id
+    }
+    mo_rework_mfg_order_item_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_rework_mfg_order_item_id
+        int8 fk_mfg_order_id
+        int8 fk_volume_number_id
+        int8 fk_material_id
+    }
+    mo_router_step {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_production_orders_id
+    }
+    mo_sales_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_third_party_organization_id
+    }
+    mo_sales_order_materials {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_sales_order_id
+        int8 fk_material_id
+    }
+    mo_sales_order_mfg_order_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_sales_order_id
+        int8 fk_material_id
+        int8 fk_mfg_order_id
+    }
+    mo_steel_core_number {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_volume_number_id
+    }
+    mo_unload_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_volume_number_id
+        int8[] fk_mfg_report_record_ids
+        int8 fk_material_produce_record_id
+    }
+    mo_volume_number {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+    }
+    mo_workstation_mfg_order_config_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workshop_id
+        int8 fk_workstation_id
+        int8 fk_mfg_order_id
+    }
+    mo_workstation_volume_number_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workstation_id
+        int8 fk_volume_number_id
+    }
+    oauth_access_token {
+    }
+    oauth_approvals {
+    }
+    oauth_client_details {
+    }
+    oauth_client_token {
+    }
+    oauth_code {
+    }
+    oauth_refresh_token {
+    }
+    qc_aql_plan {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_aql_plan_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_aql_plan_id
+    }
+    qc_cutting_inspection {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_third_party_organization_id
+        int8[] fk_layered_volume_number_ids
+        int8 fk_cutting_volume_number_id
+        int8 fk_material_id
+        int8 fk_equipment_id
+        int8 fk_user_id
+        int8 fk_workstation_id
+        int8[] fk_defective_phenomenon_ids
+        int8 fk_shift_id
+    }
+    qc_end_face_inspection {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_equipment_id
+        int8 fk_volume_number_id
+        int8 fk_operator_id
+    }
+    qc_granulation_inspection {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_product_level_id
+        int8 fk_third_party_organization_id
+        int8 fk_material_id
+        int8 fk_user_id
+        int8 fk_workstation_id
+        int8 fk_shift_id
+        int8 fk_scrap_weighing_id
+    }
+    qc_inspection_auto_determination_rule {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_inspection_calc_formula {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_inspection_calc_metrics {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_calc_metrics_type_id
+    }
+    qc_inspection_calc_metrics_ref_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_calc_metrics_id
+    }
+    qc_inspection_calc_metrics_type {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_parent_id
+    }
+    qc_inspection_execution_defective_cause {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_execution_log_id
+        int8 fk_defective_type_id
+        int8 fk_defective_phenomenon_id
+    }
+    qc_inspection_execution_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_order_id
+        int8 fk_mfg_batch_id
+        int8 fk_iqc_inspection_order_id
+    }
+    qc_inspection_execution_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_operator_id
+        int8 fk_inspection_execution_log_id
+        int8 fk_inspection_execution_plan_item_id
+    }
+    qc_inspection_execution_plan_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_execution_log_id
+        int8 fk_inspection_plan_item_id
+    }
+    qc_inspection_execution_repair_plan {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_execution_log_id
+        int8 fk_process_route_id
+        int8 fk_mfg_order_id
+    }
+    qc_inspection_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_item_category_id
+        int8 fk_inspection_method_id
+        int8 fk_inspection_standard_id
+        int8 fk_inspection_tool_id
+        int8 fk_inspection_level_id
+    }
+    qc_inspection_item_category {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_inspection_level {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_inspection_method {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_inspection_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_plan_id
+        int8 fk_mfg_order_id
+        int8 fk_process_id
+        int8 fk_process_route_step_id
+        int8 fk_mfg_task_id
+        int8 fk_workstation_id
+        int8 fk_material_id
+        int8 fk_volume_number_id
+        int8 fk_process_number_id
+        int8 fk_shift_id
+        int8 fk_product_level_id
+        int8 fk_inventory_list_id
+        int8 fk_scrap_weighing_id
+    }
+    qc_inspection_order_batch {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_order_id
+        int8 fk_mfg_batch_id
+    }
+    qc_inspection_order_isolation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_order_id
+    }
+    qc_inspection_order_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_order_id
+        int8 fk_iqc_inspection_order_id
+        int8 fk_inspection_plan_item_id
+        int8 fk_inspection_item_id
+    }
+    qc_inspection_order_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_order_id
+        int8 fk_operator_id
+        int8 fk_mfg_batch_id
+    }
+    qc_inspection_plan {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_reviewer_id
+        int8 fk_aql_plan_id
+    }
+    qc_inspection_plan_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_plan_item_group_id
+        int8 fk_inspection_item_id
+        int8 fk_inspection_plan_id
+        int8[] fk_inspection_calc_metrics_ids
+        int8 fk_inspection_standard_id
+    }
+    qc_inspection_plan_item_group {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_plan_id
+        int8 fk_inspection_item_category_id
+    }
+    qc_inspection_standard {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_inspection_tool {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_iqc_inspection_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_inspection_character_id
+        int8 fk_inspection_plan_id
+        int8 fk_material_id
+        int8 fk_third_party_organization_id
+        int8 fk_project_id
+    }
+    qc_iqc_inspection_order_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_iqc_inspection_order_id
+        int8 fk_operator_id
+    }
+    qc_iqc_inspection_order_pick_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_iqc_inspection_order_id
+    }
+    qc_iqc_return_material_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_third_party_organization_id
+    }
+    qc_iqc_return_material_order_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_iqc_return_material_order_id
+        int8 fk_iqc_inspection_order_id
+    }
+    qc_iqc_return_material_order_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_iqc_return_material_order_id
+        int8 fk_operator_id
+    }
+    qc_material_inspection_character {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_third_party_organization_id
+    }
+    qc_moc_change_category {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_moc_change_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_moc_change_category_id
+    }
+    qc_moc_change_rule {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_moc_change_category_id
+        int8 fk_moc_change_item_id
+        int8 fk_moc_checklist_id
+    }
+    qc_moc_check_category {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_moc_check_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_moc_check_category_id
+    }
+    qc_moc_checklist {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_checker_id
+    }
+    qc_moc_checklist_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_moc_checklist_id
+        int8 fk_department_id
+        int8 fk_moc_check_item_id
+        int8 fk_principal_id
+    }
+    qc_moc_request {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_moc_change_item_id
+        int8 fk_checker_id
+    }
+    qc_moc_request_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_moc_request_id
+        int8 fk_operator_id
+    }
+    qc_moc_task {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_moc_request_id
+        int8 fk_moc_check_item_id
+        int8 fk_department_id
+        int8 fk_principal_id
+    }
+    qc_moc_task_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_moc_task_id
+        int8 fk_operator_id
+    }
+    qc_qc_local_message {
+        int8 id
+        int8 fk_factory_id
+    }
+    qc_return_inspection {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_third_party_organization_id
+        int8 fk_return_volume_number_id
+        int8 fk_material_id
+        int8 fk_inventory_order_id
+        int8 fk_user_id
+        int8 fk_workstation_id
+        int8 fk_shift_id
+        int8 fk_pallet_code_id
+    }
+    qc_return_work_inspection {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_product_level_id
+        int8 fk_third_party_organization_id
+        int8 fk_volume_number_id
+        int8 fk_material_id
+        int8 fk_equipment_id
+        int8 fk_user_id
+        int8 fk_workstation_id
+        int8 fk_shift_id
+    }
+    qc_sample_auto_determination_rule {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_auto_determination_rule_id
+        int8 fk_inspection_plan_item_id
+        int8 fk_inspection_item_id
+    }
+    qc_special_procurement_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_order_id
+        int8 fk_inspection_execution_log_id
+        int8 fk_inspection_execution_plan_item_id
+        int8 fk_original_inspection_plan_item_id
+        int8 fk_target_inspection_plan_item_id
+        int8 fk_original_third_party_organization_id
+        int8 fk_target_third_party_organization_id
+    }
+    qc_transfer_customers_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inspection_order_id
+        int8 fk_original_third_party_organization_id
+        int8 fk_target_third_party_organization_id
+    }
+    rps_escalation_policy {
+        int8 id
+        int8 fk_factory_id
+    }
+    rps_exception {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_line_id
+        int8 fk_workstation_id
+        int8 fk_equipment_id
+        int8 fk_exception_major_category_id
+        int8 fk_exception_minor_category_id
+        int8 fk_mfg_order_id
+        int8 fk_reporter_id
+        int8 fk_sign_in_user_id
+        int8 fk_pre_close_user_id
+        int8 fk_close_user_id
+        int8 fk_last_receiver_user_id
+        int8 fk_last_transfer_user_id
+        int8 fk_exception_severity_level_id
+        int8 fk_direct_responder_id
+        int8 fk_inspection_order_id
+        int8 fk_check_task_id
+        int8 fk_ccheck_task_id
+        int8 fk_tooling_id
+        int8 fk_standardization_manager_id
+        int8 fk_training_manager_id
+        int8 fk_standardized_training_id
+        int8 fk_training_id
+    }
+    rps_exception_cause_solution {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_exception_minor_category_id
+        int8 fk_exception_description_id
+    }
+    rps_exception_description {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_exception_minor_category_id
+        int8 fk_exception_major_category_id
+    }
+    rps_exception_major_category {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_exception_severity_level_id
+    }
+    rps_exception_minor_category {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_exception_severity_level_id
+        int8 fk_exception_major_category_id
+    }
+    rps_exception_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_exception_id
+        int8 fk_operator_id
+    }
+    rps_exception_severity_level {
+        int8 id
+        int8 fk_factory_id
+    }
+    rps_exception_spare_part_usage_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_exception_id
+        int8 fk_spare_part_id
+    }
+    rps_exception_transfer_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_transfer_user_id
+        int8 fk_receiver_user_id
+        int8 fk_exception_id
+    }
+    rps_rule_category {
+        int8 id
+        int8 fk_factory_id
+    }
+    rps_rule_config {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_rule_category_id
+    }
+    rps_sign_in_rule_category {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_sign_in_type_id
+    }
+    rps_sign_in_rule_config {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_sign_in_rule_category_id
+    }
+    rps_sign_in_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    rps_standardized_training {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_manager_id
+        int8 fk_training_instructor_id
+    }
+    rpt_report_config {
+        int8 id
+        int8 fk_factory_id
+    }
+    rpt_report_excel {
+        int8 id
+        int8 fk_factory_id
+    }
+    rpt_report_unit_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_unit_id
+    }
+    tc_task {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_task_type_id
+        int8 fk_principal_id
+        int8 fk_accepting_user_id
+        int8 fk_business_id
+    }
+    tc_task_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_task_id
+    }
+    tc_task_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    tm_meeting {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_presenter_id
+        int8 fk_meeting_template_id
+    }
+    tm_meeting_attendance {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_attendee_id
+        int8 fk_meeting_id
+    }
+    tm_meeting_index {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_report_id
+    }
+    tm_meeting_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_meeting_id
+        int8 fk_operator_id
+    }
+    tm_meeting_task {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_meeting_task_category_id
+        int8 fk_principal_id
+        int8 fk_parent_id
+        int8[] fk_principal_ids
+    }
+    tm_meeting_task_category {
+        int8 id
+        int8 fk_factory_id
+    }
+    tm_meeting_task_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_meeting_task_id
+        int8 fk_operator_id
+    }
+    tm_meeting_template {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_meeting_tier_id
+        int8 fk_presenter_id
+    }
+    tm_meeting_template_cascading_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_up_meeting_template_id
+        int8 fk_down_meeting_template_id
+    }
+    tm_meeting_template_meeting_index_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_meeting_template_id
+        int8 fk_meeting_index_id
+    }
+    tm_meeting_template_meeting_task_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_meeting_template_id
+        int8 fk_meeting_task_id
+    }
+    tm_meeting_tier {
+        int8 id
+        int8 fk_factory_id
+    }
+    uc_account_activity {
+        int8 id
+        int8 fk_user_id
+        int8 fk_factory_id
+    }
+    uc_account_opening_huawei {
+        int8 id
+    }
+    uc_account_removal_registry {
+        int8 id
+        int8 fk_user_id
+        int8 fk_handle_user_id
+    }
+    uc_factory_calender {
+        int8 id
+        int8 fk_factory_id
+    }
+    uc_hierarchy {
+        int8 id
+        int8 fk_top_hierarchy_item_id
+        int8 fk_factory_id
+    }
+    uc_hierarchy_item {
+        int8 id
+        int8 fk_parent_id
+        int8 fk_factory_id
+    }
+    uc_line {
+        int8 id
+        int8 fk_principal_id
+        int8 fk_workshop_id
+        int8 fk_factory_id
+    }
+    uc_line_resource_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_line_id
+        int8 fk_resource_id
+    }
+    uc_line_shift_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_line_id
+        int8 fk_shift_id
+    }
+    uc_menu_item {
+        int8 id
+        int8 fk_parent_id
+        int8 fk_factory_id
+    }
+    uc_module {
+        int8 id
+    }
+    uc_module_menu_item_lnk {
+        int8 id
+        int8 fk_module_id
+        int8 fk_menu_item_id
+    }
+    uc_package {
+        int8 id
+    }
+    uc_package_module_lnk {
+        int8 id
+        int8 fk_package_id
+        int8 fk_module_id
+    }
+    uc_permission {
+        int8 id
+        int8 fk_factory_id
+    }
+    uc_post {
+        int8 id
+        int8 fk_factory_id
+    }
+    uc_prefered_workstation_group {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_user_id
+        int8[] fk_workstation_ids
+    }
+    uc_role {
+        int8 id
+        int8 fk_factory_id
+    }
+    uc_role_hierarchy_item_lnk {
+        int8 id
+        int8 fk_role_id
+        int8 fk_hierarchy_item_id
+    }
+    uc_role_menu_item_lnk {
+        int8 id
+        int8 fk_role_id
+        int8 fk_menu_item_id
+    }
+    uc_role_permission_lnk {
+        int8 id
+        int8 fk_role_id
+        int8 fk_permission_id
+    }
+    uc_shift {
+        int8 id
+        int8 fk_factory_id
+    }
+    uc_shift_scheduling {
+        int8 id
+        int8 fk_shift_id
+        int8 fk_factory_id
+    }
+    uc_shift_scheduling_effect_priority {
+        int8 id
+        int8 fk_factory_id
+    }
+    uc_tenant {
+        int8 id
+    }
+    uc_tenant_package_lnk {
+        int8 id
+        int8 fk_tenant_id
+        int8 fk_package_id
+        int8 fk_factory_id
+    }
+    uc_tenant_role_lnk {
+        int8 id
+        int8 fk_tenant_id
+        int8 fk_role_id
+    }
+    uc_user {
+        int8 id
+        int8 fk_department_id
+        int8 fk_superior_id
+    }
+    uc_user_group {
+        int8 id
+        int8 fk_factory_id
+    }
+    uc_user_group_user_lnk {
+        int8 id
+        int8 fk_user_group_id
+        int8 fk_user_id
+    }
+    uc_user_hierarchy_item_lnk {
+        int8 id
+        int8 fk_user_id
+        int8 fk_hierarchy_item_id
+    }
+    uc_user_post_lnk {
+        int8 id
+        int8 fk_post_id
+        int8 fk_user_id
+    }
+    uc_user_role_lnk {
+        int8 id
+        int8 fk_user_id
+        int8 fk_role_id
+    }
+    uc_user_tenant_package_lnk_lnk {
+        int8 id
+        int8 fk_tenant_package_lnk_id
+        int8 fk_user_id
+    }
+    uc_workshop {
+        int8 id
+        int8 fk_principal_id
+        int8 fk_hierarchy_item_id
+        int8 fk_factory_id
+    }
+    uc_workstation {
+        int8 id
+        int8 fk_line_id
+        int8 fk_factory_id
+    }
+    uc_workstation_user_group_lnk {
+        int8 id
+        int8 fk_workstation_id
+        int8 fk_user_group_id
+    }
+    uc_workstation_user_lnk {
+        int8 id
+        int8 fk_workstation_id
+        int8 fk_user_id
+    }
+    undo_log {
+        int4 id
+    }
+    wms_adjustment_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_adjustment_order_id
+        int8 fk_inventory_task_id
+        int8 fk_material_id
+    }
+    wms_adjustment_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_id
+        int8 fk_check_order_id
+        int8 fk_cost_center_id
+        int8 fk_ledger_account_id
+    }
+    wms_barcode {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_workstation_id
+        int8 fk_material_id
+        int8 fk_packaging_relationship_id
+        int8 fk_third_party_organization_id
+    }
+    wms_barcode_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_barcode_id
+    }
+    wms_barcode_operation_log_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_barcode_operation_log_id
+        int8 fk_volume_number_id
+        int8 fk_material_id
+        int8 fk_packaging_type_id
+    }
+    wms_barcode_print_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_barcode_id
+    }
+    wms_box_code_volume_number_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_box_code_id
+        int8 fk_volume_number_id
+    }
+    wms_check_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_id
+        int8 fk_warehouse_space_id
+        int8 fk_inventory_properties_id
+    }
+    wms_dispatching_mfg_task_print_log_follow_code {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_dispatching_mfg_task_print_log_id
+    }
+    wms_granulation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_old_material_id
+        int8 fk_new_material_id
+        int8 fk_volume_number_id
+        int8 fk_production_orders_id
+    }
+    wms_incoming_inspection_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_order_detail_id
+    }
+    wms_incoming_inspection_order_inventory_order_detail_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_order_detail_id
+        int8 fk_incoming_inspection_order_id
+    }
+    wms_inventory_batch {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+    }
+    wms_inventory_list {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_warehouse_space_id
+        int8 fk_inventory_batch_id
+        int8 fk_inventory_properties_id
+        _varchar fk_follow_code
+        int8 fk_packaging_type_id
+    }
+    wms_inventory_list_cdc_copy {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_warehouse_space_id
+        int8 fk_inventory_batch_id
+        int8 fk_inventory_properties_id
+    }
+    wms_inventory_movement_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_movement_order_id
+        int8 fk_material_id
+        int8 fk_inventory_properties_id
+    }
+    wms_inventory_movement_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_id
+    }
+    wms_inventory_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_purchase_order_id
+        int8 fk_mfg_order_id
+        int8 fk_inbound_warehouse_id
+        int8 fk_outbound_warehouse_id
+        int8 fk_third_party_organization_id
+        int8 fk_source_inventory_order_id
+        int8 fk_cost_center_id
+        int8 fk_ledger_account_id
+        int8[] fk_mfg_order_ids
+        int8[] fk_source_inventory_order_ids
+        int8 fk_procurement_section_id
+    }
+    wms_inventory_order_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_order_id
+        int8 fk_material_id
+        int8 fk_inventory_properties_id
+        int8 fk_source_inventory_order_detail_id
+        int8 fk_mfg_order_produce_plan_item_id
+        int8 fk_mfg_report_log_id
+        int8 fk_mfg_order_id
+        int8 fk_source_inventory_order_id
+        int8[] fk_line_ids
+        int8[] fk_workshop_ids
+        int8[] fk_mfg_order_ids
+        int8 fk_purchase_order_id
+        int8 fk_purchase_order_detail_id
+        int8 fk_iqc_inspection_order_id
+    }
+    wms_inventory_order_operation_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_order_id
+        int8 fk_inventory_order_detail_id
+        int8 fk_inbound_warehouse_id
+        int8 fk_outbound_warehouse_id
+        int8 fk_operator_id
+    }
+    wms_inventory_produce_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_inbound_warehouse_id
+        int8 fk_outbound_warehouse_id
+        int8 fk_third_party_organization_id
+        int8 fk_process_id
+    }
+    wms_inventory_produce_order_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_produce_order_id
+        int8 fk_material_id
+        int8 fk_production_orders_id
+    }
+    wms_inventory_properties {
+        int8 id
+        int8 fk_factory_id
+    }
+    wms_inventory_properties_rule {
+        int8 id
+        int8 fk_factory_id
+    }
+    wms_inventory_properties_rule_default_value {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_properties_rule_id
+        int8[] fk_warehouse_ids
+    }
+    wms_inventory_properties_transfer_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_properties_transfer_order_id
+        int8 fk_material_id
+        int8 fk_inventory_properties_id
+    }
+    wms_inventory_properties_transfer_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_id
+        int8 fk_cost_center_id
+        int8 fk_ledger_account_id
+    }
+    wms_inventory_task {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_warehouse_space_id
+        int8 fk_check_order_id
+        int8 fk_inventory_properties_id
+    }
+    wms_inventory_warehouse {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_warehouse_id
+    }
+    wms_material_store_alert_config {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_warehouse_id
+        int8 fk_warehouse_zone_id
+        int8 fk_warehouse_space_id
+    }
+    wms_material_store_config {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_id
+        int8 fk_batch_generate_rule_id
+    }
+    wms_material_type_warehouse_order_type {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_material_type_id
+        int8 fk_warehouse_id
+    }
+    wms_merge_pallet_record {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_first_barcode_id
+        int8 fk_second_barcode_id
+    }
+    wms_merge_pallet_record_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_barcode_id
+        int8 fk_merge_pallet_record_id
+        int8 fk_volume_number_id
+        int8 fk_material_id
+    }
+    wms_outbound_strategy {
+        int8 id
+        int8 fk_factory_id
+    }
+    wms_outbound_strategy_item {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_outbound_strategy_id
+    }
+    wms_packaging_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    wms_pallet_code_box_code_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pallet_code_id
+        int8 fk_box_code_id
+    }
+    wms_pallet_code_volume_number_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pallet_code_id
+        int8 fk_volume_number_id
+        int8 fk_packaging_type_id
+        int8 fk_material_id
+    }
+    wms_process_warehouse_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_process_id
+        int8 fk_warehouse_id
+    }
+    wms_purchase_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_id
+        int8 fk_third_party_organization_id
+    }
+    wms_purchase_order_detail {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_purchase_order_id
+        int8 fk_material_id
+        int8 fk_inventory_properties_id
+    }
+    wms_receipt_log {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_inventory_order_id
+        int8 fk_inventory_order_detail_id
+        int8 fk_material_id
+        int8 fk_warehouse_id
+        int8 fk_source_receipt_log_id
+    }
+    wms_scrap_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    wms_scrap_weighing {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_mfg_order_id
+        int8 fk_shift_id
+        int8 fk_equipment_id
+        int8 fk_scrap_type_id
+        int8 fk_inventory_list_id
+        int8 fk_production_orders_id
+        int8 fk_material_id
+    }
+    wms_split_pallet_code_volume_number_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_pallet_code_id
+        int8 fk_volume_number_id
+    }
+    wms_store_operation_details {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_store_operation_order_id
+        int8 fk_material_id
+        int8 fk_warehouse_space_id
+        int8 fk_unit_id
+        int8 fk_inventory_properties_id
+    }
+    wms_store_operation_details_inventory_list_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_store_operation_details_id
+        int8 fk_inventory_list_id
+    }
+    wms_store_operation_order {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_out_bound_warehouse_id
+        int8 fk_in_bound_warehouse_id
+        int8 fk_third_party_organization_id
+        int8 fk_mfg_order_id
+        int8 fk_mfg_order_produce_log_id
+        int8 fk_receipt_log_id
+    }
+    wms_temporary_storage_barcode {
+        int8 id
+        int8 fk_factory_id
+    }
+    wms_warehouse {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_type_id
+    }
+    wms_warehouse_route_config {
+        int8 id
+        int8 fk_factory_id
+    }
+    wms_warehouse_space {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_zone_id
+    }
+    wms_warehouse_type {
+        int8 id
+        int8 fk_factory_id
+    }
+    wms_warehouse_user_lnk {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_id
+        int8 fk_user_id
+    }
+    wms_warehouse_zone {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_warehouse_id
+    }
+    ws_websocket_message_log {
+        int8 id
+        int8 fk_factory_id
+    }
+    ws_websocket_session_log {
+        int8 id
+        int8 fk_factory_id
+    }
+    wyn_bi_report {
+        int8 id
+        int8 fk_factory_id
+    }
+    wyn_report_case {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_report_id
+    }
+    wyn_report_case_extension {
+        int8 id
+        int8 fk_factory_id
+        int8 fk_report_case_id
+    }
+    bc_batch_generate_rule }|..|| bc_code_validity_rule : "fk_code_validity_rule_id"
+    bc_batch_generate_rule }|..|| bc_process : "fk_process_id"
+    bc_by_product }|..|| bc_co_product : "fk_co_product_id"
+    bc_by_product }|..|| bc_material : "fk_material_id"
+    bc_by_product }|..|| bc_unit : "fk_unit_id"
+    bc_by_product }|..|| bc_process : "fk_process_id"
+    bc_capacity }|..|| bc_process : "fk_process_id"
+    bc_capacity }|..|| bc_material : "fk_material_id"
+    bc_co_product }|..|| bc_material : "fk_material_id"
+    bc_co_product_operation_log }|..|| bc_co_product : "fk_co_product_id"
+    bc_code_rule_config_item }|..|| bc_code_validity_rule : "fk_code_validity_rule_id"
+    bc_code_validity_rule }|..|| bc_code_rule_config : "fk_code_rule_config_id"
+    bc_custom_print_template_scene_lnk }|..|| bc_custom_print_template : "fk_custom_print_template_id"
+    bc_custom_print_template_scene_lnk }|..|| bc_material : "fk_material_id"
+    bc_cutting_plan_detail }|..|| bc_cutting_plan : "fk_cutting_plan_id"
+    bc_cutting_plan_detail }|..|| bc_material : "fk_material_id"
+    bc_cutting_plan_detail }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    bc_cutting_plan_detail }|..|| bc_packaging_relationship : "fk_packaging_relationship_id"
+    bc_defective_phenomenon }|..|| bc_defective_type : "fk_defective_type_id"
+    bc_defective_phenomenon }|..|| bc_product_level : "fk_product_level_id"
+    bc_dict_item }|..|| bc_dict : "fk_dict_id"
+    bc_layered_scheme_detail }|..|| bc_layered_scheme : "fk_layered_scheme_id"
+    bc_layered_scheme_detail }|..|| bc_material : "fk_material_id"
+    bc_layered_scheme_detail }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    bc_material }|..|| bc_material_type : "fk_material_type_id"
+    bc_material }|..|| bc_unit : "fk_unit_id"
+    bc_material }|..|| bc_material_attr : "fk_material_attr_id"
+    bc_material }|..|| bc_material_short_code : "fk_material_short_code_id"
+    bc_material }|..|| bc_incoming_material_model : "fk_incoming_material_model_id"
+    bc_material }|..|| bc_thickness : "fk_thickness_id"
+    bc_material_batch_generate_rule_lnk }|..|| bc_material : "fk_material_id"
+    bc_material_batch_generate_rule_lnk }|..|| bc_batch_generate_rule : "fk_batch_generate_rule_id"
+    bc_material_bill }|..|| bc_material : "fk_material_id"
+    bc_material_bill }|..|| bc_unit : "fk_unit_id"
+    bc_material_bill_item }|..|| bc_material_bill : "fk_material_bill_id"
+    bc_material_bill_item }|..|| bc_material : "fk_material_id"
+    bc_material_bill_item }|..|| bc_unit : "fk_unit_id"
+    bc_material_bill_item }|..|| bc_process : "fk_process_id"
+    bc_material_bill_operation_log }|..|| bc_material_bill : "fk_material_bill_id"
+    bc_material_outbound_strategy_lnk }|..|| bc_material : "fk_material_id"
+    bc_material_packaging_relationship_lnk }|..|| bc_packaging_relationship : "fk_packaging_relationship_id"
+    bc_material_packaging_relationship_lnk }|..|| bc_material : "fk_material_id"
+    bc_material_process_route_lnk }|..|| bc_material : "fk_material_id"
+    bc_material_process_route_lnk }|..|| bc_process_route : "fk_process_route_id"
+    bc_material_project_lnk }|..|| bc_material : "fk_material_id"
+    bc_material_project_lnk }|..|| bc_project : "fk_project_id"
+    bc_material_third_party_organization_lnk }|..|| bc_material : "fk_material_id"
+    bc_material_third_party_organization_lnk }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    bc_material_unit_lnk }|..|| bc_material : "fk_material_id"
+    bc_mfg_bom }|..|| bc_material : "fk_material_id"
+    bc_mfg_bom }|..|| bc_unit : "fk_unit_id"
+    bc_mfg_bom_item }|..|| bc_mfg_bom : "fk_mfg_bom_id"
+    bc_mfg_bom_item }|..|| bc_material : "fk_material_id"
+    bc_mfg_bom_item }|..|| bc_process : "fk_process_id"
+    bc_mfg_bom_item }|..|| bc_unit : "fk_unit_id"
+    bc_mfg_bom_operation_log }|..|| bc_mfg_bom : "fk_mfg_bom_id"
+    bc_packaging_relationship_detail }|..|| bc_packaging_relationship : "fk_packaging_relationship_id"
+    bc_print_rule_config }|..|| bc_process : "fk_process_id"
+    bc_print_rule_config }|..|| bc_print_template : "fk_print_template_id"
+    bc_print_template_variable }|..|| bc_print_template : "fk_print_template_id"
+    bc_printer_setup }|..|| bc_print_template : "fk_print_template_id"
+    bc_process }|..|| bc_unit : "fk_unit_id"
+    bc_process_defective_phenomenon_lnk }|..|| bc_process : "fk_process_id"
+    bc_process_defective_phenomenon_lnk }|..|| bc_defective_phenomenon : "fk_defective_phenomenon_id"
+    bc_process_number }|..|| bc_thickness : "fk_thickness_id"
+    bc_process_number_inspection_plan_item }|..|| bc_process_number : "fk_process_number_id"
+    bc_process_route_step }|..|| bc_process_route : "fk_process_route_id"
+    bc_process_route_step }|..|| bc_process : "fk_process_id"
+    bc_process_work_hour_setting_lnk }|..|| bc_process : "fk_process_id"
+    bc_process_work_hour_setting_lnk }|..|| bc_work_hour_setting : "fk_work_hour_setting_id"
+    bc_process_workstation_lnk }|..|| bc_process : "fk_process_id"
+    bc_project }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    bc_severity }|..|| bc_product_level : "fk_product_level_id"
+    bc_skill_matrix }|..|| bc_skill_matrix_type : "fk_skill_matrix_type_id"
+    bc_skill_matrix_custom_info }|..|| bc_skill_matrix : "fk_skill_matrix_id"
+    bc_skill_matrix_data }|..|| bc_skill_matrix_user : "fk_skill_matrix_user_id"
+    bc_skill_matrix_data }|..|| bc_skill_matrix_row_item : "fk_skill_matrix_row_item_id"
+    bc_skill_matrix_data }|..|| bc_skill_matrix_level : "fk_skill_matrix_level_id"
+    bc_skill_matrix_level }|..|| bc_skill_matrix : "fk_skill_matrix_id"
+    bc_skill_matrix_operation_log }|..|| bc_skill_matrix : "fk_skill_matrix_id"
+    bc_skill_matrix_row }|..|| bc_skill_matrix : "fk_skill_matrix_id"
+    bc_skill_matrix_row_item }|..|| bc_skill_matrix_row : "fk_skill_matrix_row_id"
+    bc_skill_matrix_user }|..|| bc_skill_matrix : "fk_skill_matrix_id"
+    bc_third_party_organization }|..|| bc_district : "fk_district_id"
+    eqp_ccheck_item }|..|| bc_basic_result_set : "fk_basic_result_set_id"
+    eqp_data_acquisition }|..|| bc_material : "fk_material_id"
+    eqp_data_acquisition }|..|| bc_unit : "fk_unit_id"
+    eqp_equipment }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    eqp_product_mode_setting }|..|| bc_process_route : "fk_process_route_id"
+    eqp_product_mode_setting }|..|| bc_process_route_step : "fk_process_route_step_id"
+    eqp_product_mode_setting }|..|| bc_process : "fk_process_id"
+    eqp_spare_part }|..|| bc_unit : "fk_unit_id"
+    eqp_tooling }|..|| bc_unit : "fk_unit_id"
+    gemba_check_item }|..|| bc_basic_result_set : "fk_basic_result_set_id"
+    gemba_check_item_snapshot }|..|| bc_basic_result_set : "fk_basic_result_set_id"
+    mo_capacity_notice }|..|| bc_capacity : "fk_capacity_id"
+    mo_charging_bucket_feed_record }|..|| bc_material : "fk_material_id"
+    mo_esop_file_detail }|..|| bc_material : "fk_material_id"
+    mo_esop_file_detail }|..|| bc_process_route : "fk_process_route_id"
+    mo_layered_record }|..|| bc_layered_scheme : "fk_layered_scheme_id"
+    mo_layered_record }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    mo_layered_record }|..|| bc_material : "fk_material_id"
+    mo_material_produce_record }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_material_produce_record }|..|| bc_process : "fk_process_id"
+    mo_material_produce_record }|..|| bc_material : "fk_material_id"
+    mo_material_produce_record }|..|| bc_process_number : "fk_process_number_id"
+    mo_mfg_batch }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_mfg_batch }|..|| bc_process : "fk_process_id"
+    mo_mfg_batch_freeze_config }|..|| bc_process : "fk_process_id"
+    mo_mfg_batch_freeze_config }|..|| bc_freeze_cause : "fk_freeze_cause_id"
+    mo_mfg_batch_freeze_config }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_mfg_batch_freeze_config }|..|| bc_unfreeze_measure : "fk_unfreeze_measure_id"
+    mo_mfg_combination_order }|..|| bc_cutting_plan_detail : "fk_cutting_plan_detail_id"
+    mo_mfg_order }|..|| bc_material : "fk_material_id"
+    mo_mfg_order }|..|| bc_process_route : "fk_process_route_id"
+    mo_mfg_order }|..|| bc_packaging_relationship : "fk_packaging_relationship_id"
+    mo_mfg_order }|..|| bc_cutting_plan : "fk_cutting_plan_id"
+    mo_mfg_order }|..|| bc_layered_scheme : "fk_layered_scheme_id"
+    mo_mfg_order_output_accumulation }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_mfg_order_output_accumulation }|..|| bc_process : "fk_process_id"
+    mo_mfg_order_output_accumulation }|..|| bc_unit : "fk_unit_id"
+    mo_mfg_order_produce_log }|..|| bc_process : "fk_process_id"
+    mo_mfg_order_produce_log }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_mfg_order_produce_log }|..|| bc_material : "fk_material_id"
+    mo_mfg_order_produce_log }|..|| bc_unit : "fk_unit_id"
+    mo_mfg_order_produce_plan_item }|..|| bc_material : "fk_material_id"
+    mo_mfg_order_produce_plan_item }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_mfg_order_produce_plan_item }|..|| bc_unit : "fk_unit_id"
+    mo_mfg_order_produce_plan_item_snapshot }|..|| bc_material : "fk_material_id"
+    mo_mfg_order_produce_plan_item_snapshot }|..|| bc_unit : "fk_unit_id"
+    mo_mfg_order_produce_plan_item_snapshot }|..|| bc_material_type : "fk_material_type_id"
+    mo_mfg_order_produce_plan_item_snapshot }|..|| bc_material_attr : "fk_material_attr_id"
+    mo_mfg_produce_scrap_record }|..|| bc_material : "fk_material_id"
+    mo_mfg_produce_scrap_record }|..|| bc_process : "fk_process_id"
+    mo_mfg_report_log }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_mfg_report_log }|..|| bc_process : "fk_process_id"
+    mo_mfg_report_log }|..|| bc_material : "fk_material_id"
+    mo_mfg_report_record }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_mfg_report_record }|..|| bc_process : "fk_process_id"
+    mo_mfg_report_record }|..|| bc_material : "fk_material_id"
+    mo_mfg_report_record }|..|| bc_process_number : "fk_process_number_id"
+    mo_mfg_report_record }|..|| bc_layered_scheme : "fk_layered_scheme_id"
+    mo_mfg_report_record }|..|| bc_cutting_plan : "fk_cutting_plan_id"
+    mo_mfg_report_record }|..|| bc_packaging_relationship : "fk_packaging_relationship_id"
+    mo_mfg_report_record }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    mo_mfg_task }|..|| bc_process_route_step : "fk_process_route_step_id"
+    mo_mfg_task }|..|| bc_process : "fk_process_id"
+    mo_mfg_trace_lnk }|..|| bc_process_number : "fk_process_number_id"
+    mo_mfg_user_work_hour_log }|..|| bc_work_hour_setting : "fk_work_hour_setting_id"
+    mo_pw_payroll_detail }|..|| bc_material : "fk_material_id"
+    mo_pw_payroll_detail }|..|| bc_process : "fk_process_id"
+    mo_pw_piece_rate }|..|| bc_process : "fk_process_id"
+    mo_rework_mfg_order_item }|..|| bc_material : "fk_material_id"
+    mo_rework_mfg_order_item_detail }|..|| bc_material : "fk_material_id"
+    mo_sales_order }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    mo_sales_order_materials }|..|| bc_material : "fk_material_id"
+    mo_sales_order_mfg_order_lnk }|..|| bc_material : "fk_material_id"
+    mo_volume_number }|..|| bc_material : "fk_material_id"
+    qc_cutting_inspection }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    qc_cutting_inspection }|..|| bc_material : "fk_material_id"
+    qc_granulation_inspection }|..|| bc_product_level : "fk_product_level_id"
+    qc_granulation_inspection }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    qc_granulation_inspection }|..|| bc_material : "fk_material_id"
+    qc_inspection_execution_defective_cause }|..|| bc_defective_type : "fk_defective_type_id"
+    qc_inspection_execution_defective_cause }|..|| bc_defective_phenomenon : "fk_defective_phenomenon_id"
+    qc_inspection_execution_repair_plan }|..|| bc_process_route : "fk_process_route_id"
+    qc_inspection_order }|..|| bc_process : "fk_process_id"
+    qc_inspection_order }|..|| bc_process_route_step : "fk_process_route_step_id"
+    qc_inspection_order }|..|| bc_material : "fk_material_id"
+    qc_inspection_order }|..|| bc_process_number : "fk_process_number_id"
+    qc_inspection_order }|..|| bc_product_level : "fk_product_level_id"
+    qc_iqc_inspection_order }|..|| bc_material : "fk_material_id"
+    qc_iqc_inspection_order }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    qc_iqc_inspection_order }|..|| bc_project : "fk_project_id"
+    qc_iqc_return_material_order }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    qc_material_inspection_character }|..|| bc_material : "fk_material_id"
+    qc_material_inspection_character }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    qc_return_inspection }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    qc_return_inspection }|..|| bc_material : "fk_material_id"
+    qc_return_work_inspection }|..|| bc_product_level : "fk_product_level_id"
+    qc_return_work_inspection }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    qc_return_work_inspection }|..|| bc_material : "fk_material_id"
+    rpt_report_unit_lnk }|..|| bc_unit : "fk_unit_id"
+    wms_adjustment_detail }|..|| bc_material : "fk_material_id"
+    wms_adjustment_order }|..|| bc_cost_center : "fk_cost_center_id"
+    wms_adjustment_order }|..|| bc_ledger_account : "fk_ledger_account_id"
+    wms_barcode }|..|| bc_material : "fk_material_id"
+    wms_barcode }|..|| bc_packaging_relationship : "fk_packaging_relationship_id"
+    wms_barcode }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    wms_barcode_operation_log_detail }|..|| bc_material : "fk_material_id"
+    wms_inventory_batch }|..|| bc_material : "fk_material_id"
+    wms_inventory_list }|..|| bc_material : "fk_material_id"
+    wms_inventory_list_cdc_copy }|..|| bc_material : "fk_material_id"
+    wms_inventory_movement_detail }|..|| bc_material : "fk_material_id"
+    wms_inventory_order }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    wms_inventory_order }|..|| bc_cost_center : "fk_cost_center_id"
+    wms_inventory_order }|..|| bc_ledger_account : "fk_ledger_account_id"
+    wms_inventory_order }|..|| bc_procurement_section : "fk_procurement_section_id"
+    wms_inventory_order_detail }|..|| bc_material : "fk_material_id"
+    wms_inventory_produce_order }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    wms_inventory_produce_order }|..|| bc_process : "fk_process_id"
+    wms_inventory_produce_order_detail }|..|| bc_material : "fk_material_id"
+    wms_inventory_properties_transfer_detail }|..|| bc_material : "fk_material_id"
+    wms_inventory_properties_transfer_order }|..|| bc_cost_center : "fk_cost_center_id"
+    wms_inventory_properties_transfer_order }|..|| bc_ledger_account : "fk_ledger_account_id"
+    wms_inventory_task }|..|| bc_material : "fk_material_id"
+    wms_inventory_warehouse }|..|| bc_material : "fk_material_id"
+    wms_material_store_alert_config }|..|| bc_material : "fk_material_id"
+    wms_material_store_config }|..|| bc_material : "fk_material_id"
+    wms_material_store_config }|..|| bc_batch_generate_rule : "fk_batch_generate_rule_id"
+    wms_material_type_warehouse_order_type }|..|| bc_material_type : "fk_material_type_id"
+    wms_merge_pallet_record_detail }|..|| bc_material : "fk_material_id"
+    wms_pallet_code_volume_number_lnk }|..|| bc_material : "fk_material_id"
+    wms_process_warehouse_lnk }|..|| bc_process : "fk_process_id"
+    wms_purchase_order }|..|| bc_third_party_organization : "fk_third_party_organization_id"
+    wms_purchase_order_detail }|..|| bc_material : "fk_material_id"
+    wms_receipt_log }|..|| bc_material : "fk_material_id"
+    wms_scrap_weighing }|..|| bc_material : "fk_material_id"
+    wms_store_operation_details }|..|| bc_material : "fk_material_id"
+    wms_store_operation_details }|..|| bc_unit : "fk_unit_id"
+    wms_store_operation_order }|..|| bc_third_party_organization : "fk_third_party_organization_id"

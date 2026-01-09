@@ -1,0 +1,5 @@
+{
+  "maxTextSize": 10000000,
+  "flowchart": { "useMaxWidth": false },
+  "securityLevel": "loose"
+}
